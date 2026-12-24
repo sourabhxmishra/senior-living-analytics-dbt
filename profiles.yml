@@ -1,0 +1,9 @@
+# Local DuckDB profile. Safe to commit: it points at a local file only,
+# with no credentials. Copy to ~/.dbt/profiles.yml or pass --profiles-dir .
+senior_living_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: senior_living.duckdb
+      threads: 4

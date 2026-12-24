@@ -1,0 +1,31 @@
+name: senior_living_analytics
+version: 1.0.0
+config-version: 2
+
+profile: senior_living_analytics
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  analysis_start_date: "2023-01-01"
+  analysis_end_date: "2024-12-31"
+
+models:
+  senior_living_analytics:
+    staging:
+      +materialized: view
+      +tags: ["staging"]
+    intermediate:
+      +materialized: view
+      +tags: ["intermediate"]
+    marts:
+      +materialized: table
+      +tags: ["marts"]
+
+seeds:
+  senior_living_analytics:
+    +quote_columns: false
