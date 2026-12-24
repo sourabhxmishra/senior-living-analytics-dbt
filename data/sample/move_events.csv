@@ -1,0 +1,11 @@
+event_id,resident_id,community_id,unit_id,event_type,event_date,event_reason
+EVT-000001,RES-00001,COM-001,COM-001-U001,move_in,2022-10-04,new_resident
+EVT-000002,RES-00001,COM-001,COM-001-U001,move_out,2023-12-06,higher_level_of_care
+EVT-000003,RES-00002,COM-001,COM-001-U001,move_in,2024-01-25,new_resident
+EVT-000004,RES-00003,COM-001,COM-001-U002,move_in,2022-07-18,new_resident
+EVT-000005,RES-00003,COM-001,COM-001-U002,move_out,2023-09-14,higher_level_of_care
+EVT-000006,RES-00004,COM-001,COM-001-U002,move_in,2023-10-26,new_resident
+EVT-000007,RES-00004,COM-001,COM-001-U002,move_out,2024-12-02,deceased
+EVT-000008,RES-00005,COM-001,COM-001-U002,move_in,2024-12-23,new_resident
+EVT-000009,RES-00006,COM-001,COM-001-U003,move_in,2023-01-03,new_resident
+EVT-000010,RES-00006,COM-001,COM-001-U003,move_out,2024-07-04,financial

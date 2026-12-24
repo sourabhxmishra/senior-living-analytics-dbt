@@ -1,0 +1,11 @@
+resident_id,first_name,last_name,birth_date,gender,community_id,unit_id,care_level,move_in_date,move_out_date,move_out_reason
+RES-00001,Angel,Hill,1947-10-20,female,COM-001,COM-001-U001,independent_living,2022-10-04,2023-12-06,higher_level_of_care
+RES-00002,Jill,Rhodes,1934-11-24,female,COM-001,COM-001-U001,independent_living,2024-01-25,,
+RES-00003,Christopher,Henderson,1955-08-21,female,COM-001,COM-001-U002,independent_living,2022-07-18,2023-09-14,higher_level_of_care
+RES-00004,Jeffery,Wagner,1928-11-25,male,COM-001,COM-001-U002,independent_living,2023-10-26,2024-12-02,deceased
+RES-00005,James,Santos,1928-10-19,male,COM-001,COM-001-U002,independent_living,2024-12-23,,
+RES-00006,Jeffrey,Lawrence,1944-11-14,female,COM-001,COM-001-U003,assisted_living,2023-01-03,2024-07-04,financial
+RES-00007,Adam,Shaffer,1953-01-26,female,COM-001,COM-001-U003,assisted_living,2024-07-24,,
+RES-00008,Matthew,Moore,1949-08-15,male,COM-001,COM-001-U004,independent_living,2022-11-24,,
+RES-00009,Matthew,Davis,1957-08-26,male,COM-001,COM-001-U005,assisted_living,2022-08-03,2024-03-12,moved_to_family
+RES-00010,Melanie,Munoz,1930-12-23,male,COM-001,COM-001-U005,assisted_living,2024-05-11,,

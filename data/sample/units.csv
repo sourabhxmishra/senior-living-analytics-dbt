@@ -1,0 +1,11 @@
+unit_id,community_id,unit_number,unit_type,care_level,monthly_rate_usd
+COM-001-U001,COM-001,101,studio,independent_living,3190
+COM-001-U002,COM-001,102,two_bedroom,independent_living,5265
+COM-001-U003,COM-001,103,studio,assisted_living,4531
+COM-001-U004,COM-001,104,studio,independent_living,3233
+COM-001-U005,COM-001,105,studio,assisted_living,4724
+COM-001-U006,COM-001,106,two_bedroom,independent_living,5285
+COM-001-U007,COM-001,107,one_bedroom,independent_living,4136
+COM-001-U008,COM-001,108,two_bedroom,assisted_living,6923
+COM-001-U009,COM-001,109,two_bedroom,independent_living,5278
+COM-001-U010,COM-001,110,one_bedroom,memory_care,6784

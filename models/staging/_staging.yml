@@ -1,0 +1,81 @@
+version: 2
+
+models:
+  - name: stg_communities
+    description: Cleaned communities for the fictional Sunrise Valley Senior Living.
+    columns:
+      - name: community_id
+        data_tests: [unique, not_null]
+      - name: community_name
+        data_tests: [not_null]
+
+  - name: stg_units
+    description: One row per rentable unit.
+    columns:
+      - name: unit_id
+        data_tests: [unique, not_null]
+      - name: community_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_communities')
+                field: community_id
+      - name: care_level
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [independent_living, assisted_living, memory_care]
+      - name: monthly_rate_usd
+        data_tests: [not_null]
+
+  - name: stg_residents
+    description: One row per resident stay (synthetic people only).
+    columns:
+      - name: resident_id
+        data_tests: [unique, not_null]
+      - name: community_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_communities')
+                field: community_id
+      - name: unit_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_units')
+                field: unit_id
+      - name: move_in_date
+        data_tests: [not_null]
+
+  - name: stg_move_events
+    description: Move-in and move-out events derived from resident stays.
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: resident_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_residents')
+                field: resident_id
+      - name: event_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [move_in, move_out]
+
+  - name: stg_staff
+    description: One row per synthetic staff member.
+    columns:
+      - name: staff_id
+        data_tests: [unique, not_null]
+      - name: community_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_communities')
+                field: community_id
+      - name: hire_date
+        data_tests: [not_null]

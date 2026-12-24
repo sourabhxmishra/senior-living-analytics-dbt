@@ -1,0 +1,11 @@
+staff_id,first_name,last_name,community_id,role,employment_type,hire_date,termination_date,hourly_rate_usd
+STF-00001,Vanessa,Valdez,COM-001,maintenance_technician,full_time,2023-11-14,,24.19
+STF-00002,Alan,Montoya,COM-001,housekeeper,part_time,2021-01-04,,18.86
+STF-00003,Kevin,Alvarado,COM-001,activities_coordinator,full_time,2024-10-05,,23.6
+STF-00004,Sheila,Taylor,COM-001,chef,full_time,2024-06-30,,27.05
+STF-00005,Darrell,Rodriguez,COM-001,maintenance_technician,full_time,2022-09-26,,28.09
+STF-00006,Angela,Nelson,COM-001,maintenance_technician,part_time,2021-09-18,2023-10-28,27.97
+STF-00007,Cassandra,Robbins,COM-001,nurse,full_time,2024-06-14,,42.25
+STF-00008,James,Walters,COM-001,chef,full_time,2022-08-11,,25.69
+STF-00009,Joseph,Freeman,COM-001,housekeeper,full_time,2023-06-24,,18.0
+STF-00010,Rebecca,Mathis,COM-001,community_manager,full_time,2021-12-14,,48.27
